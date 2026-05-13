@@ -2,19 +2,22 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class IntelligentLearningSection extends StatelessWidget {
-  IntelligentLearningSection({super.key});
+  const IntelligentLearningSection({super.key});
 
-  final Color navy = const Color(0xff1F2E4A);
-  final Color navyLight = const Color(0xff253554);
-  final Color navyCard = const Color(0xff1A2740);
-  final Color navyDeep = const Color(0xff152035);
-  final Color red = const Color(0xffE63946);
-  final Color white = const Color(0xffFFFFFF);
-  final Color muted = const Color(0xff8A9BB8);
-  final Color cardBg = const Color(0xffF7F8FC);
-  final Color cardBorder = const Color(0xffE4E8F0);
-  final Color pageBg = const Color(0xffF0F2F8);
+  final Color navy = const Color(0xFF010029);
+  final Color navyLight = const Color(0xFF0B063D);
+  final Color navyCard = const Color(0xFF120A52);
+  final Color navyDeep = const Color(0xFF000018);
 
+  final Color red = const Color(0xFFFF4D67);
+
+  final Color white = const Color(0xFFFFFFFF);
+  final Color muted = const Color(0xFF9AA4D0);
+
+  final Color cardBg = const Color(0xFFF5F6FF);
+  final Color cardBorder = const Color(0xFFE1E4F5);
+
+  final Color pageBg = const Color(0xFFF2F4FF);
   @override
   Widget build(BuildContext context) {
     return LayoutBuilder(
@@ -161,7 +164,11 @@ class _LiveAiPanel extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [navy, navyDeep, const Color(0xff2A1535)],
+          colors: [
+            const Color(0xFF010029),
+            const Color(0xFF09002F),
+            const Color(0xFF140046),
+          ],
         ),
         borderRadius: BorderRadius.circular(20),
       ),
@@ -638,7 +645,11 @@ class _AiProgramCardState extends State<_AiProgramCard> {
         gradient: LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [widget.navy, widget.navyDeep, const Color(0xff2A1535)],
+          colors: [
+            const Color(0xFF010029),
+            const Color(0xFF09002F),
+            const Color(0xFF140046),
+          ],
         ),
         borderRadius: BorderRadius.circular(20),
       ),

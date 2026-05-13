@@ -10,8 +10,6 @@ class ResponsiveNavBar extends StatefulWidget {
   final GlobalKey howItWorksKey;
   final GlobalKey aiEngineKey;
   final GlobalKey calmKey;
-  final GlobalKey programsKey;
-  final GlobalKey coursesKey;
 
   const ResponsiveNavBar({
     super.key,
@@ -19,8 +17,6 @@ class ResponsiveNavBar extends StatefulWidget {
     required this.howItWorksKey,
     required this.aiEngineKey,
     required this.calmKey,
-    required this.programsKey,
-    required this.coursesKey,
   });
 
   @override
@@ -139,9 +135,9 @@ class _ResponsiveNavBarState extends State<ResponsiveNavBar> {
             _navItem("Calm Corner", () {
               scrollTo(widget.calmKey);
             }),
-            _navItem("Programs", () {
-              scrollTo(widget.programsKey);
-            }),
+            // _navItem("Programs", () {
+            //   scrollTo(widget.programsKey);
+            // }),
             _navItem("Courses", () {
               // scrollTo(widget.coursesKey);
             }),
@@ -166,8 +162,6 @@ class _ResponsiveNavBarState extends State<ResponsiveNavBar> {
           _mobileItem("How It Works", widget.howItWorksKey),
           _mobileItem("AI Engine", widget.aiEngineKey),
           _mobileItem("Calm Corner", widget.calmKey),
-          _mobileItem("Programs", widget.programsKey),
-          _mobileItem("Courses", widget.coursesKey),
         ],
       ),
     );

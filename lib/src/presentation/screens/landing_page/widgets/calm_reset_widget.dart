@@ -4,10 +4,10 @@ import 'package:google_fonts/google_fonts.dart';
 class CalmResetWidget extends StatelessWidget {
   const CalmResetWidget({super.key});
 
-  final Color navy = const Color(0xff1F2E4A);
-  final Color navyLight = const Color(0xff253554);
-  final Color navyCard = const Color(0xff1A2740);
-  final Color navyBorder = const Color(0xff2E4060);
+  final Color navy = const Color(0xFF010029);
+  final Color navyLight = const Color(0xFF0A063D);
+  final Color navyCard = const Color(0xFF010029);
+  final Color navyBorder = const Color(0xFF1B1659);
   final Color green = const Color(0xff00D084);
   final Color greenDim = const Color(0xff00A868);
   final Color white = const Color(0xffEEF2F0);
