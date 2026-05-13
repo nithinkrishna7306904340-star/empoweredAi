@@ -1,6 +1,6 @@
 import 'package:empowered_ai/src/presentation/controller/onBoardingcontroller/onBoardingcontroller.dart';
 import 'package:empowered_ai/src/presentation/screens/landing_page/widgets/calm_reset_widget.dart';
-import 'package:empowered_ai/src/presentation/screens/landing_page/widgets/choose_your_path.dart';
+
 import 'package:empowered_ai/src/presentation/screens/landing_page/widgets/empoweredworks.dart';
 import 'package:empowered_ai/src/presentation/screens/landing_page/widgets/feature_strip_widget.dart';
 import 'package:empowered_ai/src/presentation/screens/landing_page/widgets/footer.dart';
@@ -17,7 +17,7 @@ import 'package:get/get.dart';
 class LandingPage extends StatelessWidget {
   LandingPage({super.key});
 
-  final Color navy = const Color(0xff1F2E4A);
+  final Color navy = const Color(0xFF010029);
 
   final ScrollController scrollController = ScrollController();
 
@@ -41,8 +41,6 @@ class LandingPage extends StatelessWidget {
             howItWorksKey: howItWorksKey,
             aiEngineKey: aiEngineKey,
             calmKey: calmKey,
-            programsKey: programsKey,
-            coursesKey: coursesKey,
           ),
 
           Expanded(
@@ -77,11 +75,10 @@ class LandingPage extends StatelessWidget {
                     child: IntelligentLearningSection(),
                   ),
 
-                  Container(
-                    key: programsKey,
-                    child: const ChooseYourPathSection(),
-                  ),
-
+                  // Container(
+                  //   key: programsKey,
+                  //   child: const ChooseYourPathSection(),
+                  // ),
                   Container(
                     key: coursesKey,
                     child: const RealStudentsSection(),

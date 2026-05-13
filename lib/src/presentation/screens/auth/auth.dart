@@ -23,7 +23,7 @@ class Auth extends StatelessWidget {
   final confirmPasswordController = TextEditingController();
 
   final Color red = const Color(0xffD72638);
-  final Color navy = const Color(0xff1A2B4A);
+  final Color navy = const Color(0xFF010029);
   final Color gray = const Color(0xff6B7280);
 
   @override
@@ -34,7 +34,7 @@ class Auth extends StatelessWidget {
         height: double.infinity,
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xff1A2B4A), Color(0xff2C3E68)],
+            colors: [Color(0xFF010029), Color(0xFF010029)],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),

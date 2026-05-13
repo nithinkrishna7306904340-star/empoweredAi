@@ -14,12 +14,15 @@ class ImprovementJourneyHero extends StatelessWidget {
         : isMid
         ? 40.0
         : 30.0;
+
     final subFontSize = isWide ? 16.0 : 14.5;
+
     final vPad = isWide
         ? 90.0
         : isMid
         ? 70.0
         : 52.0;
+
     final hPad = isWide
         ? 64.0
         : isMid
@@ -34,10 +37,10 @@ class ImprovementJourneyHero extends StatelessWidget {
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
           colors: [
-            Color(0xFF0D1B35),
-            Color(0xFF162444),
-            Color(0xFF1C2E58),
-            Color(0xFF142038),
+            Color(0xFF010029),
+            Color(0xFF06003D),
+            Color(0xFF0A0050),
+            Color(0xFF010029),
           ],
           stops: [0.0, 0.3, 0.65, 1.0],
         ),
@@ -46,7 +49,7 @@ class ImprovementJourneyHero extends StatelessWidget {
         alignment: Alignment.topCenter,
         clipBehavior: Clip.none,
         children: [
-          // Magenta glow blob
+          // Top glow
           Positioned(
             top: -80,
             child: Container(
@@ -55,7 +58,7 @@ class ImprovementJourneyHero extends StatelessWidget {
               decoration: BoxDecoration(
                 gradient: RadialGradient(
                   colors: [
-                    const Color(0xFFBB2070).withOpacity(0.38),
+                    const Color(0xFFFF2F70).withOpacity(0.34),
                     Colors.transparent,
                   ],
                 ),
@@ -63,7 +66,7 @@ class ImprovementJourneyHero extends StatelessWidget {
             ),
           ),
 
-          // Blue accent blob
+          // Bottom blue glow
           Positioned(
             bottom: -20,
             right: 20,
@@ -73,7 +76,7 @@ class ImprovementJourneyHero extends StatelessWidget {
               decoration: BoxDecoration(
                 gradient: RadialGradient(
                   colors: [
-                    const Color(0xFF1565C0).withOpacity(0.2),
+                    const Color(0xFF4D6BFF).withOpacity(0.18),
                     Colors.transparent,
                   ],
                 ),
@@ -81,14 +84,14 @@ class ImprovementJourneyHero extends StatelessWidget {
             ),
           ),
 
-          // Dot-grid texture
+          // Dot grid
           Positioned.fill(child: CustomPaint(painter: _DotGridPainter())),
 
           // Main content
           Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              // Eyebrow chip
+              // Chip
               Container(
                 padding: const EdgeInsets.symmetric(
                   horizontal: 14,
@@ -103,7 +106,7 @@ class ImprovementJourneyHero extends StatelessWidget {
                   ),
                 ),
                 child: const Text(
-                  '✦  Free to start — no signup required',
+                  '✦ Free to start — no signup required',
                   style: TextStyle(
                     color: Color(0xFFFF8A99),
                     fontSize: 12,
@@ -150,14 +153,14 @@ class ImprovementJourneyHero extends StatelessWidget {
 
               SizedBox(height: isWide ? 22 : 16),
 
-              // Subtext
+              // Sub text
               ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 480),
+                constraints: const BoxConstraints(maxWidth: 500),
                 child: Text(
                   'Start with a free test. See your rank. Improve with clarity.',
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    color: const Color(0xFF90A4C0),
+                    color: const Color(0xFFA9B4E0),
                     fontSize: subFontSize,
                     height: 1.6,
                     fontWeight: FontWeight.w400,
@@ -168,7 +171,7 @@ class ImprovementJourneyHero extends StatelessWidget {
 
               SizedBox(height: isWide ? 44 : 36),
 
-              // ── Buttons ──────────────────────────────────────────
+              // Buttons
               width > 520
                   ? IntrinsicHeight(
                       child: Row(
@@ -192,7 +195,7 @@ class ImprovementJourneyHero extends StatelessWidget {
 
               SizedBox(height: isWide ? 36 : 28),
 
-              // Trust row
+              // Trust badges
               Wrap(
                 alignment: WrapAlignment.center,
                 spacing: isWide ? 28 : 16,
@@ -217,10 +220,14 @@ class ImprovementJourneyHero extends StatelessWidget {
   }
 }
 
-// ─── Primary Button ────────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────
+// PRIMARY BUTTON
+// ─────────────────────────────────────────────────────────────
+
 class _PrimaryBtn extends StatelessWidget {
   final bool isWide;
   final bool fullWidth;
+
   const _PrimaryBtn({required this.isWide, this.fullWidth = false});
 
   @override
@@ -229,11 +236,10 @@ class _PrimaryBtn extends StatelessWidget {
       fullWidth: fullWidth,
       backgroundColor: Colors.white,
       borderColor: Colors.white,
-      borderWidth: 2.0,
+      borderWidth: 2,
       shadow: BoxShadow(
-        color: const Color(0xFFFF3055).withOpacity(0.28),
+        color: const Color(0xFFFF3055).withOpacity(0.25),
         blurRadius: 24,
-        spreadRadius: 0,
         offset: const Offset(0, 8),
       ),
       onTap: () {},
@@ -241,7 +247,6 @@ class _PrimaryBtn extends StatelessWidget {
         mainAxisSize: fullWidth ? MainAxisSize.max : MainAxisSize.min,
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          // Vivid red dot with glow ring
           Container(
             width: 14,
             height: 14,
@@ -250,7 +255,7 @@ class _PrimaryBtn extends StatelessWidget {
               shape: BoxShape.circle,
               boxShadow: [
                 BoxShadow(
-                  color: const Color(0xFFEE1133).withOpacity(0.5),
+                  color: const Color(0xFFEE1133).withOpacity(0.55),
                   blurRadius: 8,
                   spreadRadius: 1,
                 ),
@@ -261,8 +266,8 @@ class _PrimaryBtn extends StatelessWidget {
           Text(
             'Take Free Diagnostic Test',
             style: TextStyle(
-              color: const Color(0xFF0D1B35),
-              fontSize: isWide ? 15.5 : 14.0,
+              color: const Color(0xFF010029),
+              fontSize: isWide ? 15.5 : 14,
               fontWeight: FontWeight.w800,
               letterSpacing: 0.2,
             ),
@@ -273,25 +278,28 @@ class _PrimaryBtn extends StatelessWidget {
   }
 }
 
-// ─── Secondary Button ──────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────
+// SECONDARY BUTTON
+// ─────────────────────────────────────────────────────────────
+
 class _SecondaryBtn extends StatelessWidget {
   final bool isWide;
   final bool fullWidth;
+
   const _SecondaryBtn({required this.isWide, this.fullWidth = false});
 
   @override
   Widget build(BuildContext context) {
     return _HeroButton(
       fullWidth: fullWidth,
-      backgroundColor: const Color(0xFF1A2E52),
-      borderColor: const Color(0xFF3A5080),
+      backgroundColor: const Color(0xFF010029),
+      borderColor: const Color(0xFF2A2A70),
       borderWidth: 1.5,
       onTap: () {},
       child: Row(
         mainAxisSize: fullWidth ? MainAxisSize.max : MainAxisSize.min,
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          // Muted grey dot — matches the original
           Container(
             width: 12,
             height: 12,
@@ -305,8 +313,8 @@ class _SecondaryBtn extends StatelessWidget {
           Text(
             'Explore Programs →',
             style: TextStyle(
-              color: const Color(0xFFCCD8EE),
-              fontSize: isWide ? 15.5 : 14.0,
+              color: const Color(0xFFD8E2FF),
+              fontSize: isWide ? 15.5 : 14,
               fontWeight: FontWeight.w600,
               letterSpacing: 0.2,
             ),
@@ -317,7 +325,10 @@ class _SecondaryBtn extends StatelessWidget {
   }
 }
 
-// ─── Shared Button Shell ───────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────
+// HERO BUTTON SHELL
+// ─────────────────────────────────────────────────────────────
+
 class _HeroButton extends StatelessWidget {
   final Widget child;
   final Color backgroundColor;
@@ -342,7 +353,7 @@ class _HeroButton extends StatelessWidget {
     Widget btn = Container(
       decoration: BoxDecoration(
         color: backgroundColor,
-        borderRadius: BorderRadius.circular(14), // <— rounded rect, not pill
+        borderRadius: BorderRadius.circular(14),
         border: Border.all(color: borderColor, width: borderWidth),
         boxShadow: shadow != null ? [shadow!] : [],
       ),
@@ -351,9 +362,9 @@ class _HeroButton extends StatelessWidget {
         borderRadius: BorderRadius.circular(14),
         child: InkWell(
           borderRadius: BorderRadius.circular(14),
-          onTap: onTap,
           splashColor: Colors.white.withOpacity(0.08),
           highlightColor: Colors.white.withOpacity(0.04),
+          onTap: onTap,
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 18),
             child: child,
@@ -366,10 +377,14 @@ class _HeroButton extends StatelessWidget {
   }
 }
 
-// ─── Trust Badge ───────────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────
+// TRUST BADGE
+// ─────────────────────────────────────────────────────────────
+
 class _TrustBadge extends StatelessWidget {
   final IconData icon;
   final String label;
+
   const _TrustBadge({required this.icon, required this.label});
 
   @override
@@ -377,12 +392,12 @@ class _TrustBadge extends StatelessWidget {
     return Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Icon(icon, color: const Color(0xFF6A85B0), size: 15),
+        Icon(icon, color: const Color(0xFF7E8CCF), size: 15),
         const SizedBox(width: 5),
         Text(
           label,
           style: const TextStyle(
-            color: Color(0xFF6A85B0),
+            color: Color(0xFF7E8CCF),
             fontSize: 12.5,
             fontWeight: FontWeight.w500,
           ),
@@ -392,7 +407,10 @@ class _TrustBadge extends StatelessWidget {
   }
 }
 
-// ─── Dot Grid Painter ──────────────────────────────────────────────────────────
+// ─────────────────────────────────────────────────────────────
+// DOT GRID
+// ─────────────────────────────────────────────────────────────
+
 class _DotGridPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
@@ -401,6 +419,7 @@ class _DotGridPainter extends CustomPainter {
       ..style = PaintingStyle.fill;
 
     const spacing = 28.0;
+
     for (double x = 0; x < size.width; x += spacing) {
       for (double y = 0; y < size.height; y += spacing) {
         canvas.drawCircle(Offset(x, y), 1.2, paint);

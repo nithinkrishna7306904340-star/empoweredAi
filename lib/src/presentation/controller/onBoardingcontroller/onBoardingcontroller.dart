@@ -8,8 +8,6 @@ import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:get/get.dart';
 
 class LandingPageController extends GetxController {
-  var selectedTab = 0.obs;
-
   RxnString accessToken = RxnString();
   RxnString refreshToken = RxnString();
 
@@ -46,10 +44,6 @@ class LandingPageController extends GetxController {
     } finally {
       isLoading.value = false;
     }
-  }
-
-  void changeTab(int index) {
-    selectedTab.value = index;
   }
 
   void scrollToSection(GlobalKey key) {

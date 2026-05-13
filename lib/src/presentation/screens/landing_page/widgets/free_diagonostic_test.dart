@@ -6,7 +6,7 @@ class StartDiagnosticSection extends StatelessWidget {
 
   const StartDiagnosticSection({super.key, this.onStartPressed});
 
-  static const Color navy = Color(0xff1F2E4A);
+  static const Color navy = Color(0xFF010029);
   static const Color red = Color(0xffE63946);
   static const Color green = Color(0xff00D084);
 
@@ -32,7 +32,7 @@ class StartDiagnosticSection extends StatelessWidget {
 
         return Container(
           width: double.infinity,
-          color: const Color(0xff162A4A),
+          color: const Color(0xFF010029),
           padding: EdgeInsets.symmetric(
             horizontal: horizontalPadding,
             vertical: verticalPadding,
@@ -181,7 +181,13 @@ class StartDiagnosticSection extends StatelessWidget {
               borderRadius: BorderRadius.circular(10),
             ),
             child: Center(
-              child: Text(icon, style: TextStyle(fontSize: isMobile ? 16 : 18)),
+              child: Text(
+                icon,
+                style: TextStyle(
+                  fontSize: isMobile ? 16 : 18,
+                  color: Colors.white,
+                ),
+              ),
             ),
           ),
           const SizedBox(width: 14),
